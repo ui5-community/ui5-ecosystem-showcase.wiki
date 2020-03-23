@@ -18,7 +18,7 @@ The following middlewares (know to this page) have been created and are availabl
 * [ui5-middleware-cfdestination](https://www.npmjs.com/package/ui5-middleware-cfdestination): use the approuter as proxy
 * [ui5-middleware-iasync](https://www.npmjs.com/package/ui5-middleware-iasync): sync UI interactions across connected browsers (alpha! careful!)
 * [ui5-middleware-livereload](https://www.npmjs.com/package/ui5-middleware-livereload): usage of livereload for development
-* [ui5-middleware-livetranspile](* https://www.npmjs.com/package/ui5-middleware-livetranspile): on-demand es6 to es5 transpile when requesting js
+* [ui5-middleware-livetranspile](https://www.npmjs.com/package/ui5-middleware-livetranspile): on-demand es6 to es5 transpile when requesting js
 * [ui5-middleware-simpleproxy](https://www.npmjs.com/package/ui5-middleware-simpleproxy): simple express proxy
 * [ui5-middleware-servestatic](https://www.npmjs.com/package/ui5-middleware-servestatic): serve static resources
 
